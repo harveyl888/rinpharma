@@ -1,0 +1,29 @@
+---
+title: "Behavior-Driven Development in the Age of AI" 
+subtitle: "Writing executable specifications with Gherkin and {cucumber} for validated, AI-ready software"
+date: '2026-12-17'
+description: Building quality software means more than writing unit tests. It means making sure the whole system behaves as everyone on the team expects. As AI agents take on more of the work of writing code, clear specifications that can be run as tests matter more than ever. In this edition of the [R/Pharma](https://rinpharma.com) Hangout sessions, Brian Repko, a software engineer who spent years with the oncology data science and translational teams at Novartis, joins us to make the case for behavior-driven development (BDD) and acceptance test-driven development (ATDD). Brian explains the Gherkin given-when-then format and shows how the `{cucumber}` R package links plain-text feature files to executable step code. He also revisits his R/Pharma 2025 work on using these tests to validate R package libraries, including running them from Quarto. The discussion then turns to how the principles from *Specification by Example* carry over to today's AI-driven spec-driven development. Topics include how executable specs could fit with CDISC CORE rules, the upcoming CDISC analysis concepts, and agentic TFL generation efforts such as Novartis' PAIR system. Brian also suggests practical first steps, starting with Shiny apps, and stresses keeping a human at the helm when working with AI agents.
+guests:
+- brepko
+draft: false
+youtube: pOBBC6V_P6M
+---
+
+{{< video https://youtu.be/pOBBC6V_P6M >}}
+
+## Resources mentioned in the Hangout
+
+* R Library Validation using ATDD (R/Pharma 2025)
+    + Presentation slides <https://brianrepko.github.io/rinpharma-2025-atdd/presentation.html>
+    + Recording <https://www.youtube.com/watch?v=nD58ZPW8e6w>
+    + GitHub Repository <https://github.com/brianrepko/rinpharma-2025-atdd>
+* `{cucumber}` R package <https://jakubsob.github.io/cucumber/>
+* Validation of R libraries for FDA/EMA submissions (blog post) <https://brianrepko.github.io/blog/posts/2025-11-06-quarto-gherkin/>
+* Specification by Example <https://gojko.net/books/specification-by-example/>
+* Specification by Example - 10 Years Later <https://gojko.net/2020/03/17/sbe-10-years/>
+* Spec-driven development Wikipedia page <https://en.wikipedia.org/wiki/Spec-driven_development>
+* Awesome Spec-Driven Development (SDD) <https://github.com/engineering4ai/awesome-spec-driven-development>
+* PAIR (AI TFL Automated Generation) <https://www.cdisc.org/sites/default/files/interchange/presentations/public/3C.5%20PAIR.pdf>
+* Verisian <https://verisian.com/>
+* CDISC Analysis Concepts Model <https://cdisc-org.github.io/analysis-concepts/>
+* Pointblank, GT, and Great Docs: A Tour Across R and Python (R/Pharma Hangout) <https://rinpharma.com/docs/hangout/recordings/pointblank/>
