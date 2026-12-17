@@ -8,7 +8,14 @@ page-layout: full
 
 The ninth R/Pharma conference has wrapped up.  Four days of workshops (24 workshops plus a hackathon) and two days of conference presentations across Europe/US and APAC time zones.  A huge **thank you** to all the workshop and conference presenters.  
 
-Recordings will follow shortly.
+Conference presentation and workshop recordings are now available on the R/Pharma YouTube channel! Below are playlists for the different conference tracks:
+
+* [Europe/US Conference Day 1 Talks](https://www.youtube.com/watch?v=RX42hIYqOP4&list=PLfgM4NKa1ccA)
+* [Europe/US Conference Day 2 Talks](https://www.youtube.com/watch?v=KBeaNnaN254&list=PLbVNnb-h4ksk)
+* [Asia Pacific Conference Day 1 Talks](https://www.youtube.com/watch?v=SdWTzfDke8U&list=PLROAoZdh6vPA)
+* [Asia Pacific Conference Day 2 Talks](https://www.youtube.com/watch?v=TBTwtuaTqLg&list=PLOU0-O-JiqCo)
+* [On-Demand Talks](https://www.youtube.com/watch?v=BOmxzUbmNuo&list=PLZMjfqnXYMkk)
+* [Workshops](https://www.youtube.com/watch?v=hyUJbNHfKb0&list=PLShszDUnH3Tg)
 
 
 <!--

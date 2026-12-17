@@ -33,9 +33,10 @@ hangouts:
     Title: "ARD and ARS"
     Guests: "Daniel Sjoberg"
     Recording: "ards"
-  - Date: "to be determined"
+  - Date: "2026-12-17"
     Title: "Behavior-Driven Development"
-    Guests: "Brian Repko & Jacub Sobolewski"
+    Guests: "Brian Repko"
+    Recording: "spec_driven_dev"
 ---
 
 Each month R/Pharma brings you a live Hangout featuring key innovators across the world of open source and life sciences.  
