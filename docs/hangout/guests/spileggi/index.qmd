@@ -10,9 +10,6 @@ about:
   - icon: link
     text: Piping Hot Data
     href: https://www.pipinghotdata.com/
-  - icon: video
-    text: Package Management
-    href: ../recordings/package_management
   - icon: linkedin
     href: https://www.linkedin.com/in/shannon-m-pileggi/
   - icon: bluesky
@@ -26,3 +23,5 @@ about:
 ---
 
  Shannon Pileggi (she/her) is an Associate Directory of Data Science at The Prostate Cancer Clinical Trials Consortium, an occasional blogger, a frequent workshop instructor, and a member of the R-Ladies Leadership team. She enjoys automating data wrangling and data outputs, and making both data insights and learning new material digestible.
+
+{{< hangout-recordings >}}
