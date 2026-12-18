@@ -11,6 +11,8 @@ youtube: jjVwSx2QIHs
 
 {{< video https://youtu.be/jjVwSx2QIHs >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * `{gtsummary}` <https://www.danieldsjoberg.com/gtsummary/>

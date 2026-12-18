@@ -11,6 +11,8 @@ youtube: 6KuC3MxfNV8
 
 {{< video https://youtu.be/6KuC3MxfNV8 >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * Pointblank: Data Validation and Organization of Metadata for Local and Remote Tables

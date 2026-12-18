@@ -13,6 +13,8 @@ youtube: 2ZmTXE74xnI
 
 {{< video https://youtu.be/2ZmTXE74xnI >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * rig: The R installation manager <https://github.com/r-lib/rig?tab=readme-ov-file#id-macos-installer>
