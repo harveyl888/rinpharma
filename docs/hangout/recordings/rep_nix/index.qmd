@@ -11,6 +11,8 @@ youtube: wkjLVhaazRI
 
 {{< video https://youtu.be/wkjLVhaazRI >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * Session slides <https://b-rodrigues.github.io/repro_r_pharma/> and accompanying GitHub repository <https://github.com/b-rodrigues/repro_r_pharma/tree/main>

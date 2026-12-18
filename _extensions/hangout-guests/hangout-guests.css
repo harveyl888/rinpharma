@@ -1,0 +1,118 @@
+/* Featured guest cards rendered by the hangout-guests shortcode */
+
+.hangout-guests {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.hangout-guest .hangout-guest-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.5rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.hangout-guest a.hangout-guest-link:hover,
+.hangout-guest a.hangout-guest-link:focus-visible {
+  border-color: var(--bs-link-color, #2780e3);
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+}
+
+.hangout-guest .hangout-guest-img {
+  width: 96px;
+  height: 96px;
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hangout-guest .hangout-guest-name {
+  font-weight: 600;
+}
+
+.hangout-guest a.hangout-guest-link .hangout-guest-name {
+  color: var(--bs-link-color, #2780e3);
+}
+
+.hangout-guest .hangout-guest-subtitle {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+
+/* Recording cards rendered by the hangout-recordings shortcode */
+
+.hangout-recordings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.hangout-recording .hangout-recording-link {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.5rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.hangout-recording .hangout-recording-link:hover,
+.hangout-recording .hangout-recording-link:focus-visible {
+  border-color: var(--bs-link-color, #2780e3);
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+}
+
+.hangout-recording .hangout-recording-img {
+  flex: 0 0 auto;
+  width: 200px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.375rem;
+}
+
+.hangout-recording .hangout-recording-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.hangout-recording .hangout-recording-title {
+  font-weight: 600;
+  color: var(--bs-link-color, #2780e3);
+}
+
+.hangout-recording .hangout-recording-subtitle {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.hangout-recording .hangout-recording-date {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+
+@media (max-width: 576px) {
+  .hangout-recording .hangout-recording-link {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hangout-recording .hangout-recording-img {
+    width: 100%;
+  }
+}

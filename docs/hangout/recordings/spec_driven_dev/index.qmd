@@ -11,6 +11,8 @@ youtube: pOBBC6V_P6M
 
 {{< video https://youtu.be/pOBBC6V_P6M >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * R Library Validation using ATDD (R/Pharma 2025)

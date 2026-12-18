@@ -23,3 +23,5 @@ about:
 ---
 
 Bruno Rodrigues is the head of the statistics department at the Ministry of Research and Higher Education in Luxembourg. Before that he was senior data scientist and then manager in the data science team at PwC Luxembourg, and before that he was a research assistant at STATEC Research. His hobbies are boxing, lifting weights, cycling, cooking and reading or listening to audiobooks, which is more compatible with the life of a young father.
+
+{{< hangout-recordings >}}

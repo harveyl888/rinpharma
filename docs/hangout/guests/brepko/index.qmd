@@ -19,3 +19,5 @@ about:
 ---
 
 Brian Repko is a software engineer based in Minnesota with a long-standing passion for bioinformatics. Earlier in his career he ran his own software consulting company, contributed to the JBehave behavior-driven development framework for Java, and developed training curriculum to help organizations adopt the methodology. Brian later joined Novartis, relocating to Switzerland and spending several years on the oncology data science team, where he began working with R. After returning to Minnesota, he moved to the translational side and was responsible for the software supporting the sequencing lab for patients on Novartis clinical trials. Now retired, Brian continues to explore how behavior-driven and specification-driven development can improve R package validation and the quality of AI-assisted software in the life sciences.
+
+{{< hangout-recordings >}}

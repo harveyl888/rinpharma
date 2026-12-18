@@ -21,3 +21,5 @@ about:
 ---
 
 Daniel Sjoberg is a data scientist, biostatistician, and open-source developer serving as an executive director at Kardigan. Previously he was a Senior Principal Data Scientist at Genentech/Roche, as well as a Lead Data Science Manager at the Prostate Cancer Clinical Trials Consortium, and a Senior Biostatistician at Memorial Sloan Kettering Cancer Center in New York City. Daniel is an avid R package developer. His research interests include adaptive methods in clinical trials, precision medicine, predictive modeling, and prostate cancer screening methods. In his free time, Daniel enjoys baking, going to the beach, and running.
+
+{{< hangout-recordings >}}

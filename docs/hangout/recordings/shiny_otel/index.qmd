@@ -6,10 +6,12 @@ description: Within life sciences, Shiny applications are a vital component to e
 guests:
 - bschloerke
 draft: false
-youtube: T9uARfuwAB
+youtube: T9uARfuwABM
 ---
 
 {{< video https://youtu.be/T9uARfuwABM >}}
+
+{{< hangout-guests >}}
 
 ## Resources mentioned in the Hangout
 

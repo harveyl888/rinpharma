@@ -11,6 +11,8 @@ youtube: M5UUuBWJ6h4
 
 {{< video https://youtu.be/M5UUuBWJ6h4 >}}
 
+{{< hangout-guests >}}
+
 ## Resources mentioned in the Hangout
 
 * Presentation materials: <https://github.com/JamesHWade/shinymcp/tree/main/inst/examples/rpharma-hangout>
