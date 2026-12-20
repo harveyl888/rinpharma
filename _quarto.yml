@@ -53,7 +53,7 @@ website:
   announcement: 
     icon: bell-fill
     dismissable: true
-    content: "R/Pharma Virtual 2026 recordings are now available.  https://www.youtube.com/@rinpharma"
+    content: "R/Pharma Virtual 2026 recordings are now available.  [https://www.youtube.com/@rinpharma](https://www.youtube.com/@rinpharma)"
     type: primary
     position: below-navbar
   navbar:
